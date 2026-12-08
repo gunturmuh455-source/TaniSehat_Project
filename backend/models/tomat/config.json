@@ -1,0 +1,10 @@
+{
+  "plant_name": "tomat",
+  "model_name": "MobileNetV2 Fine-Tuned",
+  "input_size": [160, 160],
+  "color_mode": "RGB",
+  "channels": 3,
+  "preprocessing": "rescale_1_255",
+  "class_names_file": "kelas_tomat.json",
+  "model_file": "mobilenetv2_finetuned_tomat.keras"
+}
